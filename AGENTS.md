@@ -165,3 +165,15 @@ For stream collection/updater changes:
 ## Rollback
 
 Revert the latest module/updater commit or reset to the previous known-good commit. Never alter protected backup branches. If a remotely refreshed runtime is bad, publish a corrected runtime with a new stamped version; installed TVs keep the last cached bundle until the new bundle is successfully downloaded.
+
+## Maintaining this guide and finding the repository structure
+
+Before pushing a change or merging a pull request, compare its diff with `AGENTS.md`. If it changes entry points, build or test commands, component responsibilities, or instructions for the next contributor, update the affected section in the same change. After a web merge, check the merged diff the next time you sync the default branch and submit any missing correction. A change that leaves the guidance accurate needs no documentation-only commit.
+
+For the repository-wide layout, read the `<directory_structure>` section of the local Repomix output. From the repository root, generate it for the current checkout on first use and after files are added, moved, or removed (Node.js 22+).
+
+```sh
+npx --yes repomix@1.19.0 --style xml --no-files --no-file-summary --output "$(git rev-parse --git-path repomix-output.xml)"
+```
+
+Open the path printed by `git rev-parse --git-path repomix-output.xml`. The snapshot contains paths selected by Repomix and its ignore rules. Consult the source for implementation details.
