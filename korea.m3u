@@ -21,7 +21,7 @@ https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
 https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8
 #EXTINF:-1 tvg-id="LotteHomeShopping.kr@SD" group-title="쇼핑",Lotte Home Shopping (720p)
 https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8
-#EXTINF:-1 tvg-id="ShinsegaeTVShopping.kr@SD" group-title="쇼핑",Shinsegae Shopping TV (720p)
+#EXTINF:-1 tvg-id="ShinsegaeTVShopping.kr@SD" group-title="쇼핑",Shinsegae Shopping TV (1080p)
 https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="ShoppingNT.kr@SD" group-title="쇼핑",Shopping NT (720p)
 https://live.shoppingntmall.com/live/10011.m3u8
