@@ -170,10 +170,10 @@ Revert the latest module/updater commit or reset to the previous known-good comm
 
 Before pushing a change or merging a pull request, compare its diff with `AGENTS.md`. If it changes entry points, build or test commands, component responsibilities, or instructions for the next contributor, update the affected section in the same change. After a web merge, check the merged diff the next time you sync the default branch and submit any missing correction. A change that leaves the guidance accurate needs no documentation-only commit.
 
-For the repository-wide layout, read the `<directory_structure>` section of the local Repomix output. From the repository root, generate it for the current checkout on first use and after files are added, moved, or removed (Node.js 22+).
+For the repository layout, open [repomix-output.xml](repomix-output.xml). Its `<directory_structure>` lists paths selected by Repomix. Read the source files for implementation details.
+
+When adding, moving, or deleting files, regenerate the snapshot from the repository root (Node.js 22+) and include the updated XML in the same change. Run this in a clean checkout containing the intended changes.
 
 ```sh
-npx --yes repomix@1.19.0 --style xml --no-files --no-file-summary --output "$(git rev-parse --git-path repomix-output.xml)"
+npx --yes repomix@1.19.0 --style xml --parsable-style --no-files --no-file-summary --ignore repomix-output.xml --output repomix-output.xml
 ```
-
-Open the path printed by `git rev-parse --git-path repomix-output.xml`. The snapshot contains paths selected by Repomix and its ignore rules. Consult the source for implementation details.

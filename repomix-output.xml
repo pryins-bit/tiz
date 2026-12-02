@@ -1,0 +1,60 @@
+<repomix><directory_structure>.github/
+  workflows/
+    build-standalone.yml
+    check-streams.yml
+    force-update1-release.yml
+    issue-trigger-v2-release.yml
+    mark-working-release.yml
+    stamp-runtime-version.yml
+    update-playlist.yml
+    v2-release-push-trigger.yml
+    validate-module.yml
+    verify-v2-47-release.yml
+.release/
+  standalone-latest.json
+  v2-47ch-20260820.json
+  working-56ch-20260820.json
+app/
+  AGENTS.md
+  avplay-adapter.js
+  bootstrap.js
+  channel-policy.js
+  index.html
+  kbs-provider.js
+  main.js
+  numeric-remote.js
+  README.txt
+  remote-input.js
+  runtime-version.json
+  style.css
+  version.txt
+scripts/
+  approve_current_candidates.py
+  check_streams.sh
+  collect_hd_korean_streams.py
+  sync_tizen_standalone.py
+  test_avplay_adapter.js
+  test_remote_input_runtime.js
+  test_update1_runtime.js
+  update_playlist.py
+  validate_remote_contract.py
+tizen-standalone/
+  config.xml
+  README.md
+.gitignore
+AGENTS.md
+approved_channels.json
+channel_decision_log.md
+CLAUDE.md
+icon.png.txt
+korea.m3u
+LICENSE
+package.json
+README.md
+release-v2-trigger-2.txt
+release-v2-trigger.txt
+stream_candidates.json
+stream_history.jsonl
+stream_registry.json
+stream_sources.json
+THIRD_PARTY_NOTICES.md</directory_structure></repomix>
